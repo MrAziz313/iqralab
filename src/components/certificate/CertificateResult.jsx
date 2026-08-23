@@ -48,7 +48,7 @@ function CertificateResult({ certificate, searched }) {
 
           <div>
             <p className="text-sm font-semibold text-green-600">
-              Certificate Verified
+              Student Name
             </p>
 
             <h3 className="mt-1 text-2xl font-bold text-slate-900">
