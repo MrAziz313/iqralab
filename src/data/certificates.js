@@ -7,6 +7,13 @@ export const certificates = [
     issueDate: "15 Aug 2026",
     certificateImage: "/certificates/ID101BOC132111.jpeg",
   },
+  {
+    id: "185BOC341316",
+    studentName: "Ayesha BIBI",
+    course: "Basic of Computer",
+    issueDate: "15 Nov 2026",
+    certificateImage: "/certificates/ID185BOC341316.jpeg",
+  },
  {
     id: "101BOC142112",
     studentName: "Ayesha Sadiqa",
